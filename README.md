@@ -1,4 +1,4 @@
-<a href="https://iwk56.github.io"><img src="assets/header.jpg" alt="Every number has a story. 복잡한 숫자를, 누구에게나 읽히는 이야기로 정리합니다." width="100%"></a>
+<a href="https://iwk56.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp"><img src="assets/header.jpg" alt="Every number has a story. 복잡한 숫자를, 누구에게나 읽히는 이야기로 정리합니다." width="100%"></picture></a>
 
 경영학을 전공하고 **재무와 회계**를 공부했습니다.<br>
 공시에서 기업의 숫자를, 시장에서 금리의 흐름을 읽는 **리서치**를 합니다.<br>
@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://github.com/iwk56/company-analysis-report"><img src="assets/company-analysis.svg" alt="기업분석 리포트 툴" width="100%"></a>
+<a href="https://github.com/iwk56/company-analysis-report"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/company-analysis-dark.svg"><img src="assets/company-analysis.svg" alt="기업분석 리포트 툴" width="100%"></picture></a>
 
 ### [기업분석 리포트 툴](https://github.com/iwk56/company-analysis-report)
 
@@ -19,7 +19,7 @@
 
 <br>
 
-<a href="https://github.com/iwk56/macro-dashboard"><img src="assets/macro-dashboard.svg" alt="채권·금리 대시보드" width="100%"></a>
+<a href="https://github.com/iwk56/macro-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/macro-dashboard-dark.svg"><img src="assets/macro-dashboard.svg" alt="채권·금리 대시보드" width="100%"></picture></a>
 
 ### [채권·금리 대시보드](https://github.com/iwk56/macro-dashboard)
 
@@ -30,7 +30,7 @@
 
 <br>
 
-<img src="assets/pfi.svg" alt="개인 금융 리서치 워크스페이스" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pfi-dark.svg"><img src="assets/pfi.svg" alt="개인 금융 리서치 워크스페이스" width="100%"></picture>
 
 ### 개인 금융 리서치 워크스페이스 (개발 중, 비공개)
 
@@ -43,7 +43,7 @@
 
 ## 다루는 것
 
-<img src="assets/stack.svg" alt="기업 공시, 재무제표, 금리·거시경제, Python, pandas, SQL, Plotly, Streamlit, FastAPI, React, TypeScript, SQLite" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack.svg" alt="기업 공시, 재무제표, 금리·거시경제, Python, pandas, SQL, Plotly, Streamlit, FastAPI, React, TypeScript, SQLite" width="100%"></picture>
 
 ---
 

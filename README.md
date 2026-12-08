@@ -8,55 +8,42 @@
 
 <br>
 
-<a href="https://github.com/iwk56/company-analysis-LG_AX-"><img src="assets/company-analysis.svg" alt="기업분석 리포트 툴" width="100%"></a>
+<a href="https://github.com/iwk56/company-analysis-report"><img src="assets/company-analysis.svg" alt="기업분석 리포트 툴" width="100%"></a>
 
-## 기업분석 리포트 툴
+### [기업분석 리포트 툴](https://github.com/iwk56/company-analysis-report)
 
-**공시와 재무제표를 읽기 쉬운 기업 리서치로 바꾸는 도구입니다.**
-
-**왜 만들었나**
-- 회사 하나를 이해하려면 DART, 기사, 경제 지표를 따로 찾아야 했습니다.
-- 숫자를 찾아도 "그래서 어떤 상황인지"는 다시 정리해야 했습니다.
-
-**무엇을 하나**
-- 5개년 재무제표로 비율, 듀퐁, 현금흐름을 계산합니다.
-- 국내 경쟁사를 최대 6곳까지 추천해 비교합니다.
-- 사업보고서의 핵심 내용을 원문 인용과 함께 보여 줍니다.
-
-**숫자를 어떻게 믿나**
-- 재무 숫자는 코드가 계산하고 AI는 설명만 합니다.
-- AI 문장에 자료에 없는 숫자가 나오면 코드가 버립니다.
-- SK하이닉스 2025 사업보고서와 17개 값을 대조했고 모두 일치했습니다.
-
-`Python` `FastAPI` `SQLAlchemy` `React` `TypeScript` `OpenDART` `OpenAI API`
-
-**[코드와 자세한 설명 보기 →](https://github.com/iwk56/company-analysis-LG_AX-)**
+**공시와 재무제표를 읽기 쉬운 기업 리서치로 바꿉니다.**
+- 5개년 재무비율, 듀퐁, 현금흐름과 경쟁사 비교
+- 재무 숫자는 코드가 계산하고, AI는 설명만 작성
+- SK하이닉스 2025 사업보고서와 17개 값 대조, 모두 일치
 
 <br>
 
 <a href="https://github.com/iwk56/macro-dashboard"><img src="assets/macro-dashboard.svg" alt="채권·금리 대시보드" width="100%"></a>
 
-## 채권·금리 대시보드
+### [채권·금리 대시보드](https://github.com/iwk56/macro-dashboard)
 
-**장단기 금리 역전이 정말 침체로 이어졌는지 데이터로 확인하는 금리 리서치입니다.**
-
-**왜 만들었나**
-- 장단기 금리 역전은 대표적인 침체 신호로 꼽힙니다.
-- 그런데 2022년에는 역대 가장 긴 역전이 이어졌는데도 침체가 예상한 때에 오지 않았습니다.
-
-**무엇을 하나**
-- 1976년 이후 역전 구간을 찾아, 다음 침체까지 걸린 기간을 계산합니다.
-- 금리를 움직이는 6개 요인이 이론과 다르게 움직인 구간을 표시합니다.
-- 모든 분석을 이론, 실제 데이터, 어긋난 이유 순서로 보여 줍니다.
-
-**어디까지 말할 수 있나**
-- 상관관계는 함께 움직였는지만 보여 주며, 원인을 증명하지는 않습니다.
-
-`Python` `pandas` `Plotly` `Streamlit` `FRED`
-
-**[코드와 자세한 설명 보기 →](https://github.com/iwk56/macro-dashboard)**
+**장단기 금리 역전이 정말 침체로 이어졌는지 데이터로 확인합니다.**
+- 1976년 이후 역전 구간과 다음 침체까지 걸린 기간
+- 금리를 움직이는 6개 요인이 이론과 어긋난 시기
+- 이론, 실제 데이터, 어긋난 이유 순서로 정리
 
 <br>
+
+<img src="assets/pfi.svg" alt="개인 금융 리서치 워크스페이스" width="100%">
+
+### 개인 금융 리서치 워크스페이스 (개발 중, 비공개)
+
+**읽은 보고서와 기사를 쌓아 두고, 새 자료를 내가 아는 것과 비교합니다.**
+- 보고서 PDF, 기사, 메모 등록과 본문 검색
+- 뽑아낸 개념마다 원문 근거를 남기고 직접 검토한 것만 저장
+- 자료 요약·분석용 AI는 아직 연결 전
+
+<br>
+
+## 다루는 것
+
+<img src="assets/stack.svg" alt="기업 공시, 재무제표, 금리·거시경제, Python, pandas, SQL, Plotly, Streamlit, FastAPI, React, TypeScript, SQLite" width="100%">
 
 ---
 

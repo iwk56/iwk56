@@ -8,6 +8,17 @@
 
 <br>
 
+<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark.svg"><img src="assets/lg-ax.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
+
+### [LG전자 AX School 해커톤 프로젝트](https://github.com/iwk56/LG-AX-School)
+
+**LG전자의 사업 과제를 세 번, 기획서에서 작동하는 프로토타입까지 풀었습니다.**
+- 구독 고객 이탈을 먼저 찾는 AI Agent 팀 프로젝트로 장려상 (2026.10)
+- 구독료·위약금 구조 정리, 고객 글 4,616개 분석, 효과 지표 14개 설계
+- 내부 데이터 없이 공개 자료와 고객 리뷰로 문제를 증명하는 방법 설계
+
+<br>
+
 <a href="https://github.com/iwk56/company-analysis-report"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/company-analysis-dark.svg"><img src="assets/company-analysis.svg" alt="기업분석 리포트 툴" width="100%"></picture></a>
 
 ### [기업분석 리포트 툴](https://github.com/iwk56/company-analysis-report)
@@ -27,17 +38,6 @@
 - 1976년 이후 역전 구간과 다음 침체까지 걸린 기간
 - 금리를 움직이는 6개 요인이 이론과 어긋난 시기
 - 이론, 실제 데이터, 어긋난 이유 순서로 정리
-
-<br>
-
-<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark.svg"><img src="assets/lg-ax.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
-
-### [LG전자 AX School 해커톤 프로젝트](https://github.com/iwk56/LG-AX-School)
-
-**LG전자의 사업 과제를 세 번, 기획서에서 작동하는 프로토타입까지 풀었습니다.**
-- 구독 고객 이탈을 먼저 찾는 AI Agent 팀 프로젝트로 장려상 (2026.10)
-- 구독료·위약금 구조 정리, 고객 글 4,616개 분석, 효과 지표 14개 설계
-- 내부 데이터 없이 공개 자료와 고객 리뷰로 문제를 증명하는 방법 설계
 
 <br>
 

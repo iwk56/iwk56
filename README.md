@@ -21,7 +21,7 @@
 
 ### 01 · LG전자 AX School
 
-<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark-v5.svg"><img src="assets/lg-ax-v5.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
+<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark-v6.svg"><img src="assets/lg-ax-v6.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
 
 #### [LG전자 AX School 해커톤 프로젝트](https://github.com/iwk56/LG-AX-School)
 

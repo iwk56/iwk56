@@ -21,11 +21,11 @@
 
 ### 01 · LG전자 AX School
 
-<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark-v3.svg"><img src="assets/lg-ax-v3.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
+<a href="https://github.com/iwk56/LG-AX-School"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lg-ax-dark-v4.svg"><img src="assets/lg-ax-v4.svg" alt="LG전자 AX School 해커톤 프로젝트" width="100%"></picture></a>
 
 #### [LG전자 AX School 해커톤 프로젝트](https://github.com/iwk56/LG-AX-School)
 
-**문제를 찾고, 데이터로 검증하고, 사업으로 연결했습니다.**
+**문제를 찾고, 데이터를 서비스로 만들고, 사업으로 연결했습니다.**
 - **LIV:ON** · 공개 자료를 바탕으로 문제를 정의하고 서비스 가설을 기획
 - **Care Better** · 고객 VOC 4,616개를 분석해 가설을 검증하고 지표를 설계 · 장려상 (2026.10)
 - **HomeReady** · 해외 VOC를 바탕으로 FIT CHECK를 설계하고 사업성 모델링까지 확장
